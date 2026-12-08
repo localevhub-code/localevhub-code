@@ -5,91 +5,204 @@
 <meta name="google-site-verification" content="NlqMfz5aZdsDavZ71kqmiTVLLOlLXr5mSi7gJGzeaE4" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Nalgonda EV Hub - EV Showrooms and Charging Points">
+<meta name="description" content="Nalgonda EV Hub - Find EV Showrooms and Charging Points in Nalgonda District">
 <title>Nalgonda EV Hub</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#f2faf4;color:#222}
-header{background:#087b49;color:white;text-align:center;padding:25px}
-header h1{margin:0}
-nav{background:#075b39;padding:16px;text-align:center}
-nav a{color:white;text-decoration:none;margin:12px;font-weight:bold}
-  html{scroll-behavior:smooth}
-nav a,.btn{cursor:pointer}
-section{scroll-margin-top:10px}
-.hero{background:#e0f2e5;text-align:center;padding:40px 15px}
-.hero h2{color:#075b39;font-size:28px}
-.btn{display:inline-block;background:#078b43;color:white;padding:12px 20px;border:0;border-radius:8px;text-decoration:none;margin:5px}
-.section{padding:25px 15px;max-width:1000px;margin:auto}
-.section h2{text-align:center;color:#087b49}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.card{background:white;padding:18px;border-radius:14px;box-shadow:0 3px 12px #0001;text-align:center}
-.card img{width:100%;height:190px;object-fit:cover;border-radius:10px}
-.empty{padding:30px;border:1px dashed #9bbcac;border-radius:10px;text-align:center;color:#555}
-footer{background:#075b39;color:white;text-align:center;padding:20px}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f8f6;
+ color:#18352a;
+}
+header{
+ background:linear-gradient(135deg,#087b49,#075b39);
+ color:white;
+ padding:25px 15px;
+ text-align:center;
+}
+.logo{font-size:27px;font-weight:bold}
+header p{margin:8px 0 0;color:#e0f5e9}
+.hero{
+ background:linear-gradient(135deg,#e1f5e8,#f4fbf6);
+ padding:35px 18px;
+ text-align:center;
+}
+.hero h2{color:#075b39;font-size:27px;margin:0 0 12px}
+.hero p{line-height:1.6;color:#456456}
+.section{
+ max-width:950px;
+ margin:auto;
+ padding:25px 15px;
+ scroll-margin-top:15px;
+}
+.section-title{
+ text-align:center;
+ color:#087b49;
+ font-size:23px;
+ margin:8px 0 20px;
+}
+.categories{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:13px;
+}
+.category{
+ background:white;
+ border-radius:16px;
+ padding:20px 10px;
+ text-align:center;
+ text-decoration:none;
+ color:#075b39;
+ box-shadow:0 3px 14px #00000012;
+ border:1px solid #e2eee6;
+}
+.category .emoji{font-size:35px}
+.category h3{font-size:16px;margin:10px 0 5px}
+.category p{font-size:12px;color:#718278;margin:0}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:16px;
+}
+.card{
+ background:white;
+ padding:17px;
+ border-radius:15px;
+ box-shadow:0 3px 14px #00000012;
+ border:1px solid #e6eee9;
+}
+.card img{
+ width:100%;
+ height:185px;
+ object-fit:cover;
+ border-radius:11px;
+}
+.card h3{color:#087b49;margin:12px 0}
+.card p{font-size:14px;line-height:1.6;color:#52665b}
+.btn{
+ display:inline-block;
+ background:#078b49;
+ color:white;
+ text-decoration:none;
+ padding:11px 17px;
+ border-radius:9px;
+ font-size:14px;
+ font-weight:bold;
+ margin-top:8px;
+}
+.btn:active{opacity:.8}
+.empty{
+ text-align:center;
+ padding:20px;
+ color:#718278;
+}
+footer{
+ background:#075b39;
+ color:white;
+ text-align:center;
+ padding:22px 12px;
+ margin-top:25px;
+ font-size:14px;
+}
+@media(max-width:380px){
+ .logo{font-size:22px}
+ .hero h2{font-size:23px}
+ .category{padding:16px 7px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>⚡ NALGONDA EV HUB</h1>
-<p>Your Electric Vehicle Partner</p>
+ <div class="logo">⚡ NALGONDA EV HUB</div>
+ <p>Your Electric Vehicle Partner</p>
 </header>
 
-<nav>
-<a href="#showrooms">EV Showrooms</a>
-<a href="#charging">Charging Points</a>
-</nav>
-
 <div class="hero">
-<h2>Welcome to Nalgonda EV Hub</h2>
-<p>Find EV Showrooms & Charging Stations in Nalgonda District</p>
-<a class="btn" href="#showrooms">Explore Now</a>
+ <h2>Welcome to Nalgonda EV Hub</h2>
+ <p>Find EV Showrooms & Charging Stations<br>in Nalgonda District</p>
 </div>
 
+<section class="section">
+ <h2 class="section-title">Explore Nalgonda EV Hub</h2>
+
+ <div class="categories">
+  <a class="category" href="#showrooms">
+   <div class="emoji">🚗</div>
+   <h3>EV Showrooms</h3>
+   <p>Explore all EV showrooms</p>
+  </a>
+
+  <a class="category" href="#charging">
+   <div class="emoji">🔋</div>
+   <h3>Charging Points</h3>
+   <p>Find charging stations</p>
+  </a>
+ </div>
+</section>
+
 <section class="section" id="showrooms">
-<h2>🚗 EV Showrooms</h2>
-<p style="text-align:center">Nalgonda District EV Showrooms</p>
-<div class="cards">
+ <h2 class="section-title">🚗 EV Showrooms</h2>
+ <p style="text-align:center;color:#718278">
+  Nalgonda District EV Showrooms
+ </p>
+
+ <div class="cards">
+
   <div class="card">
-    <h3>Arvee TVS</h3>
-    <p>📍 Plot No. 4, 5, Beside Vishal Mart, DVK Road, Nalgonda - 508001</p>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+DVK+Road+Nalgonda+508001">
-      View Location
-    </a>
+   <h3>Arvee TVS</h3>
+   <p>📍 Plot No. 4, 5, Beside Vishal Mart, DVK Road, Nalgonda - 508001</p>
+   <a class="btn" target="_blank"
+   href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+DVK+Road+Nalgonda+508001">
+   View Location
+   </a>
   </div>
-  
 
-    <!-- Second showroom -->
-    <div class="card">
-      <h3>Arvee TVS - Chityala</h3>
-      <p>📍 Chityala, Nalgonda District</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityala+Nalgonda">
-        View Location
-      </a>
-    </div>
-
+  <div class="card">
+   <h3>Arvee TVS - Chityala</h3>
+   <p>📍 Chityala, Nalgonda District</p>
+   <a class="btn" target="_blank"
+   href="https://www.google.com/maps/search/?api=1&query=Arvee+TVS+Chityala+Nalgonda">
+   View Location
+   </a>
   </div>
+
+ </div>
 </section>
 
 <section class="section" id="charging">
-<h2>🔋 EV Charging Points</h2>
-<p style="text-align:center">Nalgonda District Charging Stations</p>
-<div class="cards">
-<div class="card">
-<img src="IMG_20261208_204750.jpg" alt="Lokesh EV Charging Hub">
-<h3>Lokesh EV Charging Hub</h3>
-<p>Network: BOLT EARTH</p>
-<p>Location: Amulya Colony, Nalgonda</p>
-<p>Hours: Open 24 Hours</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda" target="_blank">Google Maps</a>
-</div>
-</div>
+ <h2 class="section-title">🔋 EV Charging Points</h2>
+ <p style="text-align:center;color:#718278">
+  Nalgonda District Charging Stations
+ </p>
+
+ <div class="cards">
+
+  <div class="card">
+   <img src="IMG_20261208_204750.jpg"
+   alt="Lokesh EV Charging Hub">
+
+   <h3>Lokesh EV Charging Hub</h3>
+   <p>⚡ Network: BOLT EARTH</p>
+   <p>📍 Location: Amulya Colony, Nalgonda</p>
+   <p>🕒 Hours: Open 24 Hours</p>
+
+   <a class="btn" target="_blank"
+   href="https://www.google.com/maps/search/?api=1&query=Lokesh+EV+Charging+Hub+Amulya+Colony+Nalgonda">
+   Google Maps
+   </a>
+  </div>
+
+ </div>
 </section>
 
 <footer>
-<p>© 2026 Nalgonda EV Hub</p>
-<p>Connecting Nalgonda with Electric Mobility 💚</p>
+ <p>© 2026 Nalgonda EV Hub</p>
+ <p>Connecting Nalgonda with Electric Mobility 💚</p>
 </footer>
 
 </body>
