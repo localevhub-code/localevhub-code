@@ -168,11 +168,36 @@ Charging Points
 <p>Connecting Nalgonda with Electric Mobility 💚</p>
 </footer>
 <script>
+
 function searchAll() {
   const input = document.getElementById("globalSearch");
   const query = input.value.toLowerCase().trim();
 
-  const sections = ["showrooms", "charging", "prices"];
+  const sections = ["showrooms", "charging"];
+
+  let results = document.getElementById("searchResults");
+
+  if (!results) {
+    results = document.createElement("div");
+    results.id = "searchResults";
+    results.style.padding = "10px 20px";
+    results.style.display = "none";
+    results.style.gap = "12px";
+    results.style.flexDirection = "column";
+    input.parentElement.after(results);
+  }
+
+  results.innerHTML = "";
+
+  if (query === "") {
+    results.style.display = "none";
+    sections.forEach(id => {
+      const section = document.getElementById(id);
+      if (section) section.style.display = "";
+    });
+    return;
+  }
+
   let total = 0;
 
   sections.forEach(id => {
@@ -180,32 +205,26 @@ function searchAll() {
     if (!section) return;
 
     const cards = section.querySelectorAll(".card");
-    let found = 0;
 
     cards.forEach(card => {
-      const match = card.innerText.toLowerCase().includes(query);
-      card.style.display = match ? "flex" : "none";
-      if (match) found++;
+      if (card.innerText.toLowerCase().includes(query)) {
+        const copy = card.cloneNode(true);
+        copy.style.display = "flex";
+        results.appendChild(copy);
+        total++;
+      }
     });
 
-    section.style.display =
-      query === "" || found > 0 ? "" : "none";
-
-    total += found;
+    section.style.display = "none";
   });
 
-  let msg = document.getElementById("searchMessage");
+  results.style.display = "flex";
 
-  if (!msg) {
-    msg = document.createElement("p");
-    msg.id = "searchMessage";
-    input.parentElement.after(msg);
+  if (total === 0) {
+    results.innerText = "No results found";
   }
-
-  msg.innerText = query && total === 0
-    ? "No results found"
-    : "";
 }
+
 </script>
 </body>
 </html>
