@@ -150,19 +150,64 @@ Charging Points
 </div>
 </div>
 </section>
-<section class="section" id="prices">
+
+<section class="section" id="vehicles">
+
   <div class="heading">
-    EV Prices 💰
+    <span>Popular EV Vehicles</span>
+    <a class="view" href="#vehicles">View All →</a>
   </div>
 
-  <input type="text" id="priceSearch"
-  placeholder="Search Vehicle Name..."
-  style="width:100%;padding:14px;margin:15px 0;border-radius:10px;border:1px solid #ccc;">
+  <style>
+    .vehicle-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 9px;
+    }
+    .vehicle-card {
+      background: white;
+      border-radius: 16px;
+      padding: 8px 4px;
+      text-align: center;
+      box-shadow: 0 3px 10px #0002;
+      min-width: 0;
+    }
+    .vehicle-card img {
+      width: 100%;
+      height: 105px;
+      object-fit: contain;
+    }
+    .vehicle-card h3 {
+      font-size: 12px;
+      margin: 7px 0;
+    }
+  </style>
 
-  <div id="priceList">
-    <p>EV vehicle prices coming soon...</p>
+  <div class="vehicle-grid">
+
+    <div class="vehicle-card">
+      <img src="https://img-cdn.publive.online/fit-in/1200x675/smstreet/media/media_files/2025/08/29/tvs-orbiter-2025-08-29-14-58-35.jpg" alt="TVS Orbiter">
+      <h3>TVS Orbiter</h3>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="https://cdn-s3.autocarindia.com/legacy/cdni/News/20250103030649_Untitled%282%29.jpg?c=0&w=700" alt="Ather 450X">
+      <h3>Ather 450X</h3>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="https://www.gooddaytoursandtravels.com/car3.jpeg" alt="Tata Nexon EV">
+      <h3>Tata Nexon EV</h3>
+    </div>
+
+    <div class="vehicle-card">
+      <img src="https://cdn.bikedekho.com/processedimages/ola-electric/2025-s1-pro/source/2025-s1-pro69c6524885dcd.jpg" alt="Ola S1 Pro">
+      <h3>Ola S1 Pro</h3>
+    </div>
+
   </div>
 </section>
+
 <footer>
 <p>© 2026 Local EV Hub</p>
 <p>Connecting India with Electric Mobility</p>
