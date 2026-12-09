@@ -79,7 +79,14 @@ footer{background:#075b39;color:white;text-align:center;padding:20px;margin-top:
 </div>
 </details>
 </header>
-
+<div style="padding:15px 20px;background:white;">
+  <input
+    type="search"
+    id="globalSearch"
+    placeholder="🔍 Search Showrooms, Charging Points, EV Vehicles..."
+    oninput="searchAll()"
+    style="width:100%;padding:16px;border:2px solid #078b43;border-radius:12px;font-size:15px;box-sizing:border-box;">
+</div>
 <div class="hero">
 <div class="place">📍 Nalgonda</div>
 <h1>Nalgonda EV Hub</h1>
@@ -160,7 +167,46 @@ Charging Points
 <p>© 2026 Nalgonda EV Hub</p>
 <p>Connecting Nalgonda with Electric Mobility 💚</p>
 </footer>
+<script>
+function searchAll() {
+  const input = document.getElementById("globalSearch");
+  const query = input.value.toLowerCase().trim();
 
+  const sections = ["showrooms", "charging", "prices"];
+  let total = 0;
+
+  sections.forEach(id => {
+    const section = document.getElementById(id);
+    if (!section) return;
+
+    const cards = section.querySelectorAll(".card");
+    let found = 0;
+
+    cards.forEach(card => {
+      const match = card.innerText.toLowerCase().includes(query);
+      card.style.display = match ? "flex" : "none";
+      if (match) found++;
+    });
+
+    section.style.display =
+      query === "" || found > 0 ? "" : "none";
+
+    total += found;
+  });
+
+  let msg = document.getElementById("searchMessage");
+
+  if (!msg) {
+    msg = document.createElement("p");
+    msg.id = "searchMessage";
+    input.parentElement.after(msg);
+  }
+
+  msg.innerText = query && total === 0
+    ? "No results found"
+    : "";
+}
+</script>
 </body>
 </html>
 
